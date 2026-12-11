@@ -1,0 +1,88 @@
+name: stills-light-test-2
+on:
+  workflow_dispatch:
+jobs:
+  light:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        combo:
+          - label: e-720x1280-s4-noray-vol16
+            res_pct: "67"
+            samples: "4"
+            raytracing: "0"
+            vol: "16"
+            shadows: "1"
+            fastgi: "1"
+            dof: "1"
+          - label: f-720x1280-s4-noray-vol16-nodof-nofastgi
+            res_pct: "67"
+            samples: "4"
+            raytracing: "0"
+            vol: "16"
+            shadows: "1"
+            fastgi: "0"
+            dof: "0"
+          - label: g-540x960-s1-noray-vol4-noshadow-nodof-nofastgi
+            res_pct: "50"
+            samples: "1"
+            raytracing: "0"
+            vol: "4"
+            shadows: "0"
+            fastgi: "0"
+            dof: "0"
+    steps:
+      - uses: actions/checkout@v4
+      - name: System deps for Blender headless EEVEE
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libegl1 libegl-mesa0 libgles2 libgl1 libxkbcommon0 libsm6 libxi6 libxrender1 libxfixes3 libxxf86vm1 libxext6
+          free -m; nproc
+      - name: Download Blender 5.2.5 (official, mirror fallback)
+        run: |
+          set -x
+          F=blender-5.2.5-linux-x64.tar.xz
+          for base in \
+            "https://download.blender.org/release/Blender5.2" \
+            "https://ftp.nluug.nl/pub/graphics/blender/release/Blender5.2" \
+            "https://mirror.clarkson.edu/blender/release/Blender5.2"; do
+            echo "trying $base/$F"
+            if curl -fL --retry 3 -o "$F" "$base/$F"; then break; fi
+          done
+          ls -la "$F"
+          tar -xf "$F"
+          ./blender-5.2.5-linux-x64/blender --version
+      - name: Fetch CC0 assets + font
+        run: |
+          time python3 kit/assets.py fetch
+          time python3 kit/assets.py kenney
+          mkdir -p ~/.cache/stickman-studio/fonts
+          curl -fL -o ~/.cache/stickman-studio/fonts/Nunito.ttf "https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
+      - name: Render 1 light still (4.0s)
+        env:
+          STUDIO_FONT: /home/runner/.cache/stickman-studio/fonts/Nunito.ttf
+          LT_LABEL: ${{ matrix.combo.label }}
+          LT_RES_PCT: ${{ matrix.combo.res_pct }}
+          LT_SAMPLES: ${{ matrix.combo.samples }}
+          LT_RAYTRACING: ${{ matrix.combo.raytracing }}
+          LT_VOL_SAMPLES: ${{ matrix.combo.vol }}
+          LT_SHADOWS: ${{ matrix.combo.shadows }}
+          LT_FASTGI: ${{ matrix.combo.fastgi }}
+          LT_DOF: ${{ matrix.combo.dof }}
+        run: |
+          set -o pipefail
+          echo "render start $(date -u +%T)"
+          /usr/bin/time -v ./blender-5.2.5-linux-x64/blender -b --factory-startup --python light_test.py -- smoke 2>&1 | tee render-${{ matrix.combo.label }}.log
+          echo "render end $(date -u +%T)"
+          grep -E "scene built|PARAMS|still .* in|LIGHT STILL|Maximum resident" render-${{ matrix.combo.label }}.log || true
+          ls -la smoke/stills_light/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: still-${{ matrix.combo.label }}
+          path: |
+            smoke/stills_light/*.jpg
+            render-${{ matrix.combo.label }}.log
+          if-no-files-found: warn
