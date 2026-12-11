@@ -58,14 +58,20 @@ print(f"PARAMS label={label} res_pct={res_pct} samples={samples} raytracing={ray
 
 out = os.path.join(STORY, "stills_light")
 os.makedirs(out, exist_ok=True)
-f = studio.fr(4.0)
-sc.frame_set(f)
-if hasattr(studio, "_still_hook"): studio._still_hook(sc, f)
-sc.render.use_overwrite = True
-sc.render.filepath = os.path.join(out, f"{label}.jpg")
-t0 = time.time()
-bpy.ops.render.render(write_still=True)
-print(f"still {label} at 4.00 s (frame {f}) in {time.time() - t0:.1f} s")
+frames_env = os.environ.get("LT_FRAMES", "")
+if frames_env:
+    a, b = (int(x) for x in frames_env.split("-"))
+    frame_list = list(range(a, b + 1))
+else:
+    frame_list = [studio.fr(4.0)]
+for f in frame_list:
+    sc.frame_set(f)
+    if hasattr(studio, "_still_hook"): studio._still_hook(sc, f)
+    sc.render.use_overwrite = True
+    sc.render.filepath = os.path.join(out, f"{label}-f{f}.jpg")
+    t0 = time.time()
+    bpy.ops.render.render(write_still=True)
+    print(f"still {label} frame {f} in {time.time() - t0:.1f} s", flush=True)
 print("LIGHT STILL DONE:", sc.render.filepath)
 sys.stdout.flush()
 os._exit(0)
