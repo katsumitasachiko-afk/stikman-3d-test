@@ -1,7 +1,7 @@
 """light_test.py: render ONE still (t=4.0s, frame 121) with lighter EEVEE parameters.
 Test harness only — scene/characters unchanged. Overrides applied after scene build.
-Env: LT_RES_PCT (resolution %), LT_SAMPLES (TAA), LT_RAYTRACING (0/1),
-     LT_VOL_SAMPLES, LT_LABEL, STUDIO_FONT, STUDIO_V3B=1 expected.
+Env: LT_RES_PCT, LT_SAMPLES, LT_RAYTRACING (0/1), LT_VOL_SAMPLES, LT_LABEL,
+     LT_SHADOWS (0/1), LT_FASTGI (0/1), LT_DOF (0/1), STUDIO_FONT.
 Run: blender -b --factory-startup --python light_test.py -- smoke
 """
 import os, sys, time, traceback
@@ -39,14 +39,21 @@ ray = os.environ.get("LT_RAYTRACING", "1") == "1"
 vol = int(os.environ.get("LT_VOL_SAMPLES", "48"))
 label = os.environ.get("LT_LABEL", "light")
 sc.render.resolution_percentage = res_pct
-try: ee.taa_render_samples = samples
-except Exception as e: print("taa set failed", e)
-try: ee.use_raytracing = ray
-except Exception as e: print("raytracing set failed", e)
-try: ee.volumetric_samples = vol
-except Exception as e: print("vol set failed", e)
+for attr, val in (("taa_render_samples", samples), ("use_raytracing", ray), ("volumetric_samples", vol)):
+    try: setattr(ee, attr, val)
+    except Exception as e: print(attr, "set failed", e)
+if os.environ.get("LT_SHADOWS", "1") == "0":
+    try: ee.use_shadows = False
+    except Exception as e: print("shadows set failed", e)
+if os.environ.get("LT_FASTGI", "1") == "0":
+    try: ee.use_fast_gi = False
+    except Exception as e: print("fastgi set failed", e)
+if os.environ.get("LT_DOF", "1") == "0" and sc.camera:
+    try: sc.camera.data.dof.use_dof = False
+    except Exception as e: print("dof set failed", e)
 sc.render.use_motion_blur = False
 print(f"PARAMS label={label} res_pct={res_pct} samples={samples} raytracing={ray} vol_samples={vol} "
+      f"shadows={os.environ.get('LT_SHADOWS','1')} fastgi={os.environ.get('LT_FASTGI','1')} dof={os.environ.get('LT_DOF','1')} "
       f"px={sc.render.resolution_x * res_pct // 100}x{sc.render.resolution_y * res_pct // 100}")
 
 out = os.path.join(STORY, "stills_light")
