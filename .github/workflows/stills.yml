@@ -1,0 +1,55 @@
+name: stills-test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: System deps for Blender headless EEVEE
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libegl1 libegl-mesa0 libgles2 libgl1 libxkbcommon0 libsm6 libxi6 libxrender1 libxfixes3 libxxf86vm1 libxext6
+          free -m; nproc
+      - name: Download Blender 5.2.5 (official, mirror fallback)
+        run: |
+          set -x
+          F=blender-5.2.5-linux-x64.tar.xz
+          for base in \
+            "https://download.blender.org/release/Blender5.2" \
+            "https://ftp.nluug.nl/pub/graphics/blender/release/Blender5.2" \
+            "https://mirror.clarkson.edu/blender/release/Blender5.2"; do
+            echo "trying $base/$F"
+            if curl -fL --retry 3 -o "$F" "$base/$F"; then break; fi
+          done
+          ls -la "$F"
+          tar -xf "$F"
+          ./blender-5.2.5-linux-x64/blender --version
+      - name: Fetch CC0 assets + font
+        run: |
+          time python3 kit/assets.py fetch
+          time python3 kit/assets.py kenney
+          mkdir -p ~/.cache/stickman-studio/fonts
+          curl -fL -o ~/.cache/stickman-studio/fonts/Nunito.ttf "https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
+          du -sh ~/.cache/stickman-studio/* || true
+      - name: Render 2 stills (4.0s, 52.6s, v3b)
+        env:
+          STUDIO_FONT: /home/runner/.cache/stickman-studio/fonts/Nunito.ttf
+        run: |
+          set -o pipefail
+          echo "render start $(date -u +%T)"
+          /usr/bin/time -v ./blender-5.2.5-linux-x64/blender -b --factory-startup --python kit/render.py -- smoke --stills 4.0,52.6 --v3b 2>&1 | tee render.log
+          echo "render end $(date -u +%T)"
+          grep -E "scene built|still t|STILLS DONE|Maximum resident" render.log || true
+          ls -la smoke/stills/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stills
+          path: |
+            smoke/stills/*.jpg
+            render.log
+          if-no-files-found: warn
