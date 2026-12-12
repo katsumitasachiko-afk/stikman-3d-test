@@ -1849,7 +1849,7 @@ def _palm(at, h=6.5, lean=0.5, seed=1):
         a = k * 2.4 + r.uniform(-0.2, 0.2)
         tip = top + V(math.cos(a) * 2.3, math.sin(a) * 2.3, -0.9 - r.uniform(0, 0.5))
         mid = top + V(math.cos(a) * 1.3, math.sin(a) * 1.3, 0.55)
-        tube([top, mid, tip], 0.09, _MJ_LEAF if k % 2 else _MJ_LEAF2, seg=6, name="mj_palm_frond")
+        tube([top, mid, tip], 0.05, _MJ_LEAF if k % 2 else _MJ_LEAF2, seg=6, name="mj_palm_frond")
     for k in range(3):
         ball(0.16, top + V(0.22 * math.cos(k * 2.1), 0.22 * math.sin(k * 2.1), -0.28), M("#7a5a2e"), seg=10, name="mj_coconut")
 
@@ -2061,7 +2061,6 @@ def _side_rows(O, seed=1):
         for i, y in enumerate((-16, -6, 4)):
             _limasan(O + V(sx * 21, y, 0), w=5.6, roof=_MJ2_IJUK if i % 2 else _MJ2_TILE)
         _palm(O + V(sx * 19, -11, 0), h=7, lean=-sx * 0.6, seed=seed * 77 + (sx > 0))
-        _tropical_tree(O + V(sx * 20, -1, 0), h=6.5, seed=seed + sx)
 
 # ---- TH hero: palace of Majapahit where the town hall stood
 _candi_tower(TH + V(-4, 2.8, 0), h=24, w=6.2)                 # fills the old clock-tower frame, no clock
