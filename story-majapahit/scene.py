@@ -2060,8 +2060,8 @@ def _side_rows(O, seed=1):
     for sx in (-1, 1):
         for i, y in enumerate((-16, -6, 4)):
             _limasan(O + V(sx * 21, y, 0), w=5.6, roof=_MJ2_IJUK if i % 2 else _MJ2_TILE)
-        _palm(O + V(sx * 16, -11, 0), h=7, lean=-sx * 0.6, seed=seed * 77 + (sx > 0))
-        _tropical_tree(O + V(sx * 17, -1, 0), h=6.5, seed=seed + sx)
+        _palm(O + V(sx * 19, -11, 0), h=7, lean=-sx * 0.6, seed=seed * 77 + (sx > 0))
+        _tropical_tree(O + V(sx * 20, -1, 0), h=6.5, seed=seed + sx)
 
 # ---- TH hero: palace of Majapahit where the town hall stood
 _candi_tower(TH + V(-4, 2.8, 0), h=24, w=6.2)                 # fills the old clock-tower frame, no clock
@@ -2133,8 +2133,7 @@ for _sy in (-1, 1):
         _cart.append(cyl(0.18, 0.2, TN + V(_wx, _sy * 1.38, 0.5), _MJ_BRICK2, axis="Y", seg=12, origin="center", name="mj2_cart_hub"))
 for _px in (_cx - 5.5, _cx + 5.5):
     for _py in (-1.2, 1.2):
-        _cart.append(cyl(0.07, 2.6, TN + V(_px, _py, 1.05), _MJ2_WOOD, seg=8, name="mj2_cart_post"))
-_cart.append(prism([(-1.85, 3.55), (1.85, 3.55), (0, 4.5)], 12.0, TN + V(_cx, 0, 0), _MJ2_IJUK, axis="X", name="mj2_cart_roof"))
+        _cart.append(cyl(0.07, 1.1, TN + V(_px, _py, 1.05), _MJ2_WOOD, seg=8, name="mj2_cart_post"))
 _cart_g = group(_cart, "mj2_cart", at=TN)
 key_move(_cart_g, ta, tb_, to=TN + V(xf(tb_) + 16, 0, 0), kind="linear")
 key_move(_cart_g, tb_, tc_, to=TN + V(xf(tc_) + 16, 0, 0), kind="out")
