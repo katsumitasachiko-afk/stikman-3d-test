@@ -1,0 +1,967 @@
+{
+ "voice_end": 61.235,
+ "video_end": 61.585,
+ "engine": "piper id_ID-news_tts-medium",
+ "voice": "id_ID-news_tts",
+ "length_scale": "0.62",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Tahun 1336, satu sumpah di istana Majapahit mengubah peta Nusantara selamanya.",
+   "start": 0.0,
+   "end": 4.934,
+   "words": [
+    {
+     "w": "Tahun",
+     "s": 0.0,
+     "e": 0.392
+    },
+    {
+     "w": "1336,",
+     "s": 0.392,
+     "e": 0.729
+    },
+    {
+     "w": "satu",
+     "s": 0.729,
+     "e": 1.065
+    },
+    {
+     "w": "sumpah",
+     "s": 1.065,
+     "e": 1.514
+    },
+    {
+     "w": "di",
+     "s": 1.514,
+     "e": 1.738
+    },
+    {
+     "w": "istana",
+     "s": 1.738,
+     "e": 2.187
+    },
+    {
+     "w": "Majapahit",
+     "s": 2.187,
+     "e": 2.804
+    },
+    {
+     "w": "mengubah",
+     "s": 2.804,
+     "e": 3.364
+    },
+    {
+     "w": "peta",
+     "s": 3.364,
+     "e": 3.701
+    },
+    {
+     "w": "Nusantara",
+     "s": 3.701,
+     "e": 4.317
+    },
+    {
+     "w": "selamanya.",
+     "s": 4.317,
+     "e": 4.934
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "text": "Gajah Mada bukan raja. Ia mahapatih, tangan kanan Ratu Tribhuwana Tunggadewi.",
+   "start": 5.014,
+   "end": 8.857,
+   "words": [
+    {
+     "w": "Gajah",
+     "s": 5.014,
+     "e": 5.327
+    },
+    {
+     "w": "Mada",
+     "s": 5.327,
+     "e": 5.595
+    },
+    {
+     "w": "bukan",
+     "s": 5.595,
+     "e": 5.908
+    },
+    {
+     "w": "raja.",
+     "s": 5.908,
+     "e": 6.176
+    },
+    {
+     "w": "Ia",
+     "s": 6.176,
+     "e": 6.355
+    },
+    {
+     "w": "mahapatih,",
+     "s": 6.355,
+     "e": 6.846
+    },
+    {
+     "w": "tangan",
+     "s": 6.846,
+     "e": 7.204
+    },
+    {
+     "w": "kanan",
+     "s": 7.204,
+     "e": 7.517
+    },
+    {
+     "w": "Ratu",
+     "s": 7.517,
+     "e": 7.785
+    },
+    {
+     "w": "Tribhuwana",
+     "s": 7.785,
+     "e": 8.321
+    },
+    {
+     "w": "Tunggadewi.",
+     "s": 8.321,
+     "e": 8.857
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Hari pelantikannya, para pembesar menunggu: janji apa yang akan ia ucapkan?",
+   "start": 8.937,
+   "end": 12.641,
+   "words": [
+    {
+     "w": "Hari",
+     "s": 8.937,
+     "e": 9.202
+    },
+    {
+     "w": "pelantikannya,",
+     "s": 9.202,
+     "e": 9.863
+    },
+    {
+     "w": "para",
+     "s": 9.863,
+     "e": 10.128
+    },
+    {
+     "w": "pembesar",
+     "s": 10.128,
+     "e": 10.568
+    },
+    {
+     "w": "menunggu:",
+     "s": 10.568,
+     "e": 11.009
+    },
+    {
+     "w": "janji",
+     "s": 11.009,
+     "e": 11.318
+    },
+    {
+     "w": "apa",
+     "s": 11.318,
+     "e": 11.538
+    },
+    {
+     "w": "yang",
+     "s": 11.538,
+     "e": 11.803
+    },
+    {
+     "w": "akan",
+     "s": 11.803,
+     "e": 12.068
+    },
+    {
+     "w": "ia",
+     "s": 12.068,
+     "e": 12.244
+    },
+    {
+     "w": "ucapkan?",
+     "s": 12.244,
+     "e": 12.641
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Lalu ia berdiri di hadapan sang ratu, dan mengucapkan Sumpah Palapa.",
+   "start": 12.721,
+   "end": 15.948,
+   "words": [
+    {
+     "w": "Lalu",
+     "s": 12.721,
+     "e": 12.969
+    },
+    {
+     "w": "ia",
+     "s": 12.969,
+     "e": 13.135
+    },
+    {
+     "w": "berdiri",
+     "s": 13.135,
+     "e": 13.507
+    },
+    {
+     "w": "di",
+     "s": 13.507,
+     "e": 13.672
+    },
+    {
+     "w": "hadapan",
+     "s": 13.672,
+     "e": 14.045
+    },
+    {
+     "w": "sang",
+     "s": 14.045,
+     "e": 14.293
+    },
+    {
+     "w": "ratu,",
+     "s": 14.293,
+     "e": 14.541
+    },
+    {
+     "w": "dan",
+     "s": 14.541,
+     "e": 14.748
+    },
+    {
+     "w": "mengucapkan",
+     "s": 14.748,
+     "e": 15.286
+    },
+    {
+     "w": "Sumpah",
+     "s": 15.286,
+     "e": 15.617
+    },
+    {
+     "w": "Palapa.",
+     "s": 15.617,
+     "e": 15.948
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Ia bersumpah tidak menikmati palapa sebelum seluruh Nusantara tunduk pada Majapahit.",
+   "start": 16.028,
+   "end": 19.778,
+   "words": [
+    {
+     "w": "Ia",
+     "s": 16.028,
+     "e": 16.186
+    },
+    {
+     "w": "bersumpah",
+     "s": 16.186,
+     "e": 16.62
+    },
+    {
+     "w": "tidak",
+     "s": 16.62,
+     "e": 16.897
+    },
+    {
+     "w": "menikmati",
+     "s": 16.897,
+     "e": 17.331
+    },
+    {
+     "w": "palapa",
+     "s": 17.331,
+     "e": 17.647
+    },
+    {
+     "w": "sebelum",
+     "s": 17.647,
+     "e": 18.002
+    },
+    {
+     "w": "seluruh",
+     "s": 18.002,
+     "e": 18.357
+    },
+    {
+     "w": "Nusantara",
+     "s": 18.357,
+     "e": 18.791
+    },
+    {
+     "w": "tunduk",
+     "s": 18.791,
+     "e": 19.107
+    },
+    {
+     "w": "pada",
+     "s": 19.107,
+     "e": 19.344
+    },
+    {
+     "w": "Majapahit.",
+     "s": 19.344,
+     "e": 19.778
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Bali, Sunda, Palembang, Tumasik... satu per satu nama itu ia sebutkan.",
+   "start": 19.858,
+   "end": 23.098,
+   "words": [
+    {
+     "w": "Bali,",
+     "s": 19.858,
+     "e": 20.117
+    },
+    {
+     "w": "Sunda,",
+     "s": 20.117,
+     "e": 20.42
+    },
+    {
+     "w": "Palembang,",
+     "s": 20.42,
+     "e": 20.895
+    },
+    {
+     "w": "Tumasik...",
+     "s": 20.895,
+     "e": 21.284
+    },
+    {
+     "w": "satu",
+     "s": 21.284,
+     "e": 21.543
+    },
+    {
+     "w": "per",
+     "s": 21.543,
+     "e": 21.759
+    },
+    {
+     "w": "satu",
+     "s": 21.759,
+     "e": 22.018
+    },
+    {
+     "w": "nama",
+     "s": 22.018,
+     "e": 22.277
+    },
+    {
+     "w": "itu",
+     "s": 22.277,
+     "e": 22.493
+    },
+    {
+     "w": "ia",
+     "s": 22.493,
+     "e": 22.666
+    },
+    {
+     "w": "sebutkan.",
+     "s": 22.666,
+     "e": 23.098
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Para pembesar tertawa. Menyatukan Nusantara? Itu terdengar mustahil.",
+   "start": 23.178,
+   "end": 26.533,
+   "words": [
+    {
+     "w": "Para",
+     "s": 23.178,
+     "e": 23.45
+    },
+    {
+     "w": "pembesar",
+     "s": 23.45,
+     "e": 23.903
+    },
+    {
+     "w": "tertawa.",
+     "s": 23.903,
+     "e": 24.311
+    },
+    {
+     "w": "Menyatukan",
+     "s": 24.311,
+     "e": 24.855
+    },
+    {
+     "w": "Nusantara?",
+     "s": 24.855,
+     "e": 25.354
+    },
+    {
+     "w": "Itu",
+     "s": 25.354,
+     "e": 25.581
+    },
+    {
+     "w": "terdengar",
+     "s": 25.581,
+     "e": 26.079
+    },
+    {
+     "w": "mustahil.",
+     "s": 26.079,
+     "e": 26.533
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Kau serius, Gajah Mada? Nusantara itu luas sekali!",
+   "start": 26.613,
+   "end": 29.144,
+   "words": [
+    {
+     "w": "Kau",
+     "s": 26.613,
+     "e": 26.839
+    },
+    {
+     "w": "serius,",
+     "s": 26.839,
+     "e": 27.2
+    },
+    {
+     "w": "Gajah",
+     "s": 27.2,
+     "e": 27.517
+    },
+    {
+     "w": "Mada?",
+     "s": 27.517,
+     "e": 27.788
+    },
+    {
+     "w": "Nusantara",
+     "s": 27.788,
+     "e": 28.285
+    },
+    {
+     "w": "itu",
+     "s": 28.285,
+     "e": 28.511
+    },
+    {
+     "w": "luas",
+     "s": 28.511,
+     "e": 28.782
+    },
+    {
+     "w": "sekali!",
+     "s": 28.782,
+     "e": 29.144
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Tapi Gajah Mada tidak mundur. Ia menepati sumpahnya, mulai bekerja.",
+   "start": 29.224,
+   "end": 32.684,
+   "words": [
+    {
+     "w": "Tapi",
+     "s": 29.224,
+     "e": 29.501
+    },
+    {
+     "w": "Gajah",
+     "s": 29.501,
+     "e": 29.823
+    },
+    {
+     "w": "Mada",
+     "s": 29.823,
+     "e": 30.1
+    },
+    {
+     "w": "tidak",
+     "s": 30.1,
+     "e": 30.423
+    },
+    {
+     "w": "mundur.",
+     "s": 30.423,
+     "e": 30.792
+    },
+    {
+     "w": "Ia",
+     "s": 30.792,
+     "e": 30.977
+    },
+    {
+     "w": "menepati",
+     "s": 30.977,
+     "e": 31.438
+    },
+    {
+     "w": "sumpahnya,",
+     "s": 31.438,
+     "e": 31.945
+    },
+    {
+     "w": "mulai",
+     "s": 31.945,
+     "e": 32.268
+    },
+    {
+     "w": "bekerja.",
+     "s": 32.268,
+     "e": 32.684
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "Ekspedisi demi ekspedisi berangkat. Bali tunduk, Sumatera masuk pengaruh Majapahit.",
+   "start": 32.764,
+   "end": 36.757,
+   "words": [
+    {
+     "w": "Ekspedisi",
+     "s": 32.764,
+     "e": 33.246
+    },
+    {
+     "w": "demi",
+     "s": 33.246,
+     "e": 33.51
+    },
+    {
+     "w": "ekspedisi",
+     "s": 33.51,
+     "e": 33.992
+    },
+    {
+     "w": "berangkat.",
+     "s": 33.992,
+     "e": 34.475
+    },
+    {
+     "w": "Bali",
+     "s": 34.475,
+     "e": 34.739
+    },
+    {
+     "w": "tunduk,",
+     "s": 34.739,
+     "e": 35.09
+    },
+    {
+     "w": "Sumatera",
+     "s": 35.09,
+     "e": 35.528
+    },
+    {
+     "w": "masuk",
+     "s": 35.528,
+     "e": 35.836
+    },
+    {
+     "w": "pengaruh",
+     "s": 35.836,
+     "e": 36.275
+    },
+    {
+     "w": "Majapahit.",
+     "s": 36.275,
+     "e": 36.757
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Di bawah Raja Hayam Wuruk, Majapahit mencapai puncak kejayaannya.",
+   "start": 36.837,
+   "end": 39.879,
+   "words": [
+    {
+     "w": "Di",
+     "s": 36.837,
+     "e": 37.004
+    },
+    {
+     "w": "bawah",
+     "s": 37.004,
+     "e": 37.296
+    },
+    {
+     "w": "Raja",
+     "s": 37.296,
+     "e": 37.546
+    },
+    {
+     "w": "Hayam",
+     "s": 37.546,
+     "e": 37.837
+    },
+    {
+     "w": "Wuruk,",
+     "s": 37.837,
+     "e": 38.129
+    },
+    {
+     "w": "Majapahit",
+     "s": 38.129,
+     "e": 38.587
+    },
+    {
+     "w": "mencapai",
+     "s": 38.587,
+     "e": 39.004
+    },
+    {
+     "w": "puncak",
+     "s": 39.004,
+     "e": 39.337
+    },
+    {
+     "w": "kejayaannya.",
+     "s": 39.337,
+     "e": 39.879
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Ibu kotanya Trowulan: ramai pasar, candi bata merah, utusan dari pulau jauh.",
+   "start": 39.959,
+   "end": 43.535,
+   "words": [
+    {
+     "w": "Ibu",
+     "s": 39.959,
+     "e": 40.17
+    },
+    {
+     "w": "kotanya",
+     "s": 40.17,
+     "e": 40.548
+    },
+    {
+     "w": "Trowulan:",
+     "s": 40.548,
+     "e": 40.969
+    },
+    {
+     "w": "ramai",
+     "s": 40.969,
+     "e": 41.263
+    },
+    {
+     "w": "pasar,",
+     "s": 41.263,
+     "e": 41.558
+    },
+    {
+     "w": "candi",
+     "s": 41.558,
+     "e": 41.852
+    },
+    {
+     "w": "bata",
+     "s": 41.852,
+     "e": 42.105
+    },
+    {
+     "w": "merah,",
+     "s": 42.105,
+     "e": 42.399
+    },
+    {
+     "w": "utusan",
+     "s": 42.399,
+     "e": 42.736
+    },
+    {
+     "w": "dari",
+     "s": 42.736,
+     "e": 42.988
+    },
+    {
+     "w": "pulau",
+     "s": 42.988,
+     "e": 43.283
+    },
+    {
+     "w": "jauh.",
+     "s": 43.283,
+     "e": 43.535
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "text": "Tahun 1365, Mpu Prapanca menulis Nagarakretagama, mencatat luasnya naungan Majapahit.",
+   "start": 43.615,
+   "end": 49.095,
+   "words": [
+    {
+     "w": "Tahun",
+     "s": 43.615,
+     "e": 44.028
+    },
+    {
+     "w": "1365,",
+     "s": 44.028,
+     "e": 44.381
+    },
+    {
+     "w": "Mpu",
+     "s": 44.381,
+     "e": 44.676
+    },
+    {
+     "w": "Prapanca",
+     "s": 44.676,
+     "e": 45.265
+    },
+    {
+     "w": "menulis",
+     "s": 45.265,
+     "e": 45.795
+    },
+    {
+     "w": "Nagarakretagama,",
+     "s": 45.795,
+     "e": 46.797
+    },
+    {
+     "w": "mencatat",
+     "s": 46.797,
+     "e": 47.386
+    },
+    {
+     "w": "luasnya",
+     "s": 47.386,
+     "e": 47.916
+    },
+    {
+     "w": "naungan",
+     "s": 47.916,
+     "e": 48.447
+    },
+    {
+     "w": "Majapahit.",
+     "s": 48.447,
+     "e": 49.095
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "text": "Bukan semua diperintah langsung; banyak kerajaan mengaku tunduk dan membayar upeti.",
+   "start": 49.175,
+   "end": 52.82,
+   "words": [
+    {
+     "w": "Bukan",
+     "s": 49.175,
+     "e": 49.449
+    },
+    {
+     "w": "semua",
+     "s": 49.449,
+     "e": 49.724
+    },
+    {
+     "w": "diperintah",
+     "s": 49.724,
+     "e": 50.194
+    },
+    {
+     "w": "langsung;",
+     "s": 50.194,
+     "e": 50.586
+    },
+    {
+     "w": "banyak",
+     "s": 50.586,
+     "e": 50.9
+    },
+    {
+     "w": "kerajaan",
+     "s": 50.9,
+     "e": 51.292
+    },
+    {
+     "w": "mengaku",
+     "s": 51.292,
+     "e": 51.645
+    },
+    {
+     "w": "tunduk",
+     "s": 51.645,
+     "e": 51.958
+    },
+    {
+     "w": "dan",
+     "s": 51.958,
+     "e": 52.154
+    },
+    {
+     "w": "membayar",
+     "s": 52.154,
+     "e": 52.546
+    },
+    {
+     "w": "upeti.",
+     "s": 52.546,
+     "e": 52.82
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "text": "Gajah Mada wafat tahun 1364. Konon, tak ada yang sanggup menggantikannya.",
+   "start": 52.9,
+   "end": 57.556,
+   "words": [
+    {
+     "w": "Gajah",
+     "s": 52.9,
+     "e": 53.298
+    },
+    {
+     "w": "Mada",
+     "s": 53.298,
+     "e": 53.639
+    },
+    {
+     "w": "wafat",
+     "s": 53.639,
+     "e": 54.036
+    },
+    {
+     "w": "tahun",
+     "s": 54.036,
+     "e": 54.433
+    },
+    {
+     "w": "1364.",
+     "s": 54.433,
+     "e": 54.774
+    },
+    {
+     "w": "Konon,",
+     "s": 54.774,
+     "e": 55.172
+    },
+    {
+     "w": "tak",
+     "s": 55.172,
+     "e": 55.455
+    },
+    {
+     "w": "ada",
+     "s": 55.455,
+     "e": 55.739
+    },
+    {
+     "w": "yang",
+     "s": 55.739,
+     "e": 56.08
+    },
+    {
+     "w": "sanggup",
+     "s": 56.08,
+     "e": 56.591
+    },
+    {
+     "w": "menggantikannya.",
+     "s": 56.591,
+     "e": 57.556
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "text": "Dan sampai hari ini, Sumpah Palapa hidup sebagai simbol persatuan Indonesia.",
+   "start": 57.636,
+   "end": 61.235,
+   "words": [
+    {
+     "w": "Dan",
+     "s": 57.636,
+     "e": 57.845
+    },
+    {
+     "w": "sampai",
+     "s": 57.845,
+     "e": 58.18
+    },
+    {
+     "w": "hari",
+     "s": 58.18,
+     "e": 58.431
+    },
+    {
+     "w": "ini,",
+     "s": 58.431,
+     "e": 58.64
+    },
+    {
+     "w": "Sumpah",
+     "s": 58.64,
+     "e": 58.975
+    },
+    {
+     "w": "Palapa",
+     "s": 58.975,
+     "e": 59.31
+    },
+    {
+     "w": "hidup",
+     "s": 59.31,
+     "e": 59.603
+    },
+    {
+     "w": "sebagai",
+     "s": 59.603,
+     "e": 59.98
+    },
+    {
+     "w": "simbol",
+     "s": 59.98,
+     "e": 60.314
+    },
+    {
+     "w": "persatuan",
+     "s": 60.314,
+     "e": 60.775
+    },
+    {
+     "w": "Indonesia.",
+     "s": 60.775,
+     "e": 61.235
+    }
+   ]
+  }
+ ]
+}

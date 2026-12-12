@@ -1,0 +1,45 @@
+name: render-majapahit-stills
+on:
+  workflow_dispatch:
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: System deps for Blender headless EEVEE
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libegl1 libegl-mesa0 libgles2 libgl1 libxkbcommon0 libsm6 libxi6 libxrender1 libxfixes3 libxxf86vm1 libxext6
+      - name: Download Blender 5.2.5
+        run: |
+          F=blender-5.2.5-linux-x64.tar.xz
+          for base in "https://download.blender.org/release/Blender5.2" "https://ftp.nluug.nl/pub/graphics/blender/release/Blender5.2" "https://mirror.clarkson.edu/blender/release/Blender5.2"; do
+            if curl -fL --retry 3 -o "$F" "$base/$F"; then break; fi
+          done
+          tar -xf "$F"
+      - name: Fetch CC0 assets + font
+        run: |
+          python3 kit/assets.py fetch
+          python3 kit/assets.py kenney
+          mkdir -p ~/.cache/stickman-studio/fonts
+          curl -fL -o ~/.cache/stickman-studio/fonts/Nunito.ttf "https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
+      - name: Render stills (setting E)
+        env:
+          STUDIO_FONT: /home/runner/.cache/stickman-studio/fonts/Nunito.ttf
+          FR_MODE: main
+          FR_START: "1"
+          FR_END: "1"
+          FR_LIST: "60,700,1300,1820"
+        run: |
+          set -o pipefail
+          ./blender-5.2.5-linux-x64/blender -b --factory-startup --python stills_majapahit.py -- story-majapahit 2>&1 | tee render-stills.log
+          ls -la story-majapahit/frames
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: majapahit-stills
+          path: |
+            story-majapahit/frames/*.jpg
+            render-stills.log
+          if-no-files-found: warn

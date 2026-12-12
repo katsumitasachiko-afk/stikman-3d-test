@@ -1,0 +1,3233 @@
+{
+ "ppm": 1000,
+ "head_d": 0.6,
+ "body": [
+  0.44,
+  0.6
+ ],
+ "leg": 0.56,
+ "arm": 0.44,
+ "chars": {
+  "voigt_poor": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#7a6248",
+    "hat": "flat_cap",
+    "hat_color": "#4a4036",
+    "hair": "short",
+    "hair_color": "#9a9a9a",
+    "facial": "mustache",
+    "extras": [
+     "vest",
+     "buttons"
+    ]
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "voigt": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#22409a",
+    "trim": "#d63a2c",
+    "hat": "police_cap",
+    "hat_color": "#22409a",
+    "hair": "short",
+    "hair_color": "#9a9a9a",
+    "facial": "mustache",
+    "extras": [
+     "buttons",
+     "belt",
+     "epaulettes",
+     "collar",
+     "sash"
+    ]
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "mayor": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#2e2b30",
+    "hat": "none",
+    "hair": "side_part",
+    "hair_color": "#7a7a7a",
+    "facial": "mustache",
+    "glasses": true,
+    "extras": [
+     "vest",
+     "tie"
+    ]
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "treasurer": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#6d7b55",
+    "hat": "none",
+    "hair": "none",
+    "facial": "mustache",
+    "glasses": true,
+    "extras": [
+     "vest",
+     "bowtie"
+    ]
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "shopkeeper": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#9c4f7c",
+    "hat": "none",
+    "hair": "bun",
+    "hair_color": "#3b2a1e",
+    "glasses": true,
+    "extras": [
+     "apron",
+     "dress"
+    ]
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "kaiser": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#f0ebe0",
+    "trim": "#d4a23c",
+    "hat": "crown",
+    "hair": "side_part",
+    "hair_color": "#4a3b2a",
+    "facial": "mustache",
+    "extras": [
+     "epaulettes",
+     "sash",
+     "buttons",
+     "collar"
+    ]
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.8700000000000001,
+    "pivot": [
+     0.51,
+     0.54
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "photographer": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#3f6e4f",
+    "hat": "beret",
+    "hat_color": "#2b2420",
+    "hair": "curly",
+    "hair_color": "#3b2a1e",
+    "extras": [
+     "vest",
+     "bowtie"
+    ]
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "clerk": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#8a6d3b",
+    "hat": "none",
+    "hair": "side_part",
+    "hair_color": "#2b2420",
+    "glasses": true,
+    "facial": "none",
+    "extras": [
+     "vest",
+     "tie"
+    ]
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "newsboy": {
+   "height": 0.78,
+   "spec": {
+    "outfit": "#c0392b",
+    "hat": "flat_cap",
+    "hat_color": "#5a4a3a",
+    "hair": "spiky",
+    "hair_color": "#a8743c",
+    "extras": [
+     "vest"
+    ],
+    "height": 0.78
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "voigt_v3": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#263c74",
+    "trim": "#c63a2e",
+    "hat": "police_cap",
+    "hat_color": "#263c74",
+    "hair": "short",
+    "hair_color": "#9a9a9a",
+    "facial": "mustache",
+    "extras": [
+     "folds",
+     "buttons2",
+     "belt",
+     "epaulettes",
+     "collar",
+     "sash"
+    ],
+    "collar_color": "#c63a2e"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "kaiser_v3": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#27407c",
+    "trim": "#d4a23c",
+    "hat": "crown_v3",
+    "hair": "side_part",
+    "hair_color": "#4a3b2a",
+    "facial": "mustache",
+    "extras": [
+     "mantle",
+     "buttons",
+     "medals"
+    ],
+    "hat_color": "#e2b43a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.05,
+    "pivot": [
+     0.51,
+     0.72
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_01_v3": {
+   "height": 0.96,
+   "spec": {
+    "outfit": "#a34536",
+    "hat": "bowler",
+    "hair": "none",
+    "hair_color": "#6b4423",
+    "extras": [
+     "dress",
+     "folds",
+     "collar"
+    ],
+    "facial": "none",
+    "height": 0.96,
+    "trim": "#c9a24a",
+    "vest_color": "#efe6d2",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#7a2a2c"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_02_v3": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#a34536",
+    "hat": "bowler",
+    "hair": "ponytail",
+    "hair_color": "#c9a26b",
+    "extras": [
+     "folds",
+     "vest",
+     "collar"
+    ],
+    "facial": "none",
+    "height": 1.0,
+    "trim": "#8c2f2a",
+    "vest_color": "#3a3340",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#2c3a5a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_03_v3": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#755136",
+    "hat": "flat_cap",
+    "hair": "ponytail",
+    "hair_color": "#1f1a17",
+    "extras": [
+     "folds",
+     "apron"
+    ],
+    "facial": "mustache",
+    "height": 1.0,
+    "trim": "#2f4a6a",
+    "vest_color": "#b99a6a",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#3d5a36"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_04_v3": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#b4564e",
+    "hat": "straw_hat",
+    "hair": "curly",
+    "hair_color": "#3b2a1e",
+    "extras": [
+     "folds",
+     "belt",
+     "collar",
+     "tie",
+     "stripes"
+    ],
+    "facial": "beard",
+    "height": 1.0,
+    "trim": "#c9a24a",
+    "vest_color": "#5a4632",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#7a2a2c"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_05_v3": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#b4564e",
+    "hat": "none",
+    "hair": "curly",
+    "hair_color": "#3b2a1e",
+    "extras": [
+     "dress",
+     "folds",
+     "collar"
+    ],
+    "facial": "beard",
+    "height": 1.0,
+    "trim": "#c9a24a",
+    "vest_color": "#efe6d2",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#2c3a5a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_06_v3": {
+   "height": 0.92,
+   "spec": {
+    "outfit": "#338972",
+    "hat": "flat_cap",
+    "hair": "none",
+    "hair_color": "#8a8a8a",
+    "extras": [
+     "folds",
+     "belt",
+     "buttons"
+    ],
+    "facial": "none",
+    "height": 0.92,
+    "trim": "#8c2f2a",
+    "vest_color": "#3a3340",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#3d5a36"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_07_v3": {
+   "height": 1.04,
+   "spec": {
+    "outfit": "#c3914d",
+    "hat": "straw_hat",
+    "hair": "side_part",
+    "hair_color": "#a8743c",
+    "extras": [
+     "dress",
+     "folds",
+     "sash",
+     "collar"
+    ],
+    "facial": "none",
+    "height": 1.04,
+    "trim": "#2f4a6a",
+    "vest_color": "#b99a6a",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#7a2a2c"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_08_v3": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#a34536",
+    "hat": "straw_hat",
+    "hair": "long",
+    "hair_color": "#8a8a8a",
+    "extras": [
+     "folds",
+     "vest",
+     "belt"
+    ],
+    "facial": "none",
+    "height": 1.0,
+    "trim": "#c9a24a",
+    "vest_color": "#5a4632",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#2c3a5a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_09_v3": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#824c8c",
+    "hat": "bowler",
+    "hair": "none",
+    "hair_color": "#c9a26b",
+    "extras": [
+     "dress",
+     "folds",
+     "collar"
+    ],
+    "facial": "mustache",
+    "height": 1.0,
+    "trim": "#c9a24a",
+    "vest_color": "#efe6d2",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#3d5a36"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_10_v3": {
+   "height": 0.92,
+   "spec": {
+    "outfit": "#824c8c",
+    "hat": "flat_cap",
+    "hair": "none",
+    "hair_color": "#1f1a17",
+    "extras": [
+     "folds",
+     "vest",
+     "collar",
+     "stripes"
+    ],
+    "facial": "none",
+    "height": 0.92,
+    "trim": "#8c2f2a",
+    "vest_color": "#3a3340",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#7a2a2c"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_11_v3": {
+   "height": 0.92,
+   "spec": {
+    "outfit": "#3f7494",
+    "hat": "flat_cap",
+    "hair": "short",
+    "hair_color": "#a8743c",
+    "extras": [
+     "dress",
+     "folds",
+     "apron"
+    ],
+    "facial": "none",
+    "height": 0.92,
+    "trim": "#2f4a6a",
+    "vest_color": "#b99a6a",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#2c3a5a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_12_v3": {
+   "height": 0.92,
+   "spec": {
+    "outfit": "#b4564e",
+    "hat": "flat_cap",
+    "hair": "long",
+    "hair_color": "#3b2a1e",
+    "extras": [
+     "dress",
+     "folds",
+     "belt",
+     "collar"
+    ],
+    "facial": "none",
+    "height": 0.92,
+    "trim": "#c9a24a",
+    "vest_color": "#5a4632",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#3d5a36"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_13_v3": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#609ead",
+    "hat": "straw_hat",
+    "hair": "curly",
+    "hair_color": "#6b4423",
+    "extras": [
+     "folds",
+     "collar",
+     "bowtie",
+     "vest"
+    ],
+    "facial": "mustache",
+    "height": 1.0,
+    "trim": "#c9a24a",
+    "vest_color": "#efe6d2",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#7a2a2c"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_14_v3": {
+   "height": 1.04,
+   "spec": {
+    "outfit": "#338972",
+    "hat": "bowler",
+    "hair": "ponytail",
+    "hair_color": "#1f1a17",
+    "extras": [
+     "folds",
+     "belt",
+     "buttons"
+    ],
+    "facial": "none",
+    "height": 1.04,
+    "trim": "#8c2f2a",
+    "vest_color": "#3a3340",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#2c3a5a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_15_v3": {
+   "height": 1.04,
+   "spec": {
+    "outfit": "#bc7230",
+    "hat": "flat_cap",
+    "hair": "none",
+    "hair_color": "#1f1a17",
+    "extras": [
+     "folds",
+     "sash",
+     "collar"
+    ],
+    "facial": "beard",
+    "height": 1.04,
+    "trim": "#2f4a6a",
+    "vest_color": "#b99a6a",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#3d5a36"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_16_v3": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#619957",
+    "hat": "flat_cap",
+    "hair": "ponytail",
+    "hair_color": "#8a8a8a",
+    "extras": [
+     "folds",
+     "vest",
+     "belt",
+     "stripes"
+    ],
+    "facial": "none",
+    "height": 1.0,
+    "trim": "#c9a24a",
+    "vest_color": "#5a4632",
+    "collar_color": "#f3ecdc",
+    "apron_color": "#ece3cf",
+    "tie_color": "#7a2a2c"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_01": {
+   "height": 0.96,
+   "spec": {
+    "outfit": "#c0392b",
+    "hat": "bowler",
+    "hair": "none",
+    "hair_color": "#6b4423",
+    "extras": [
+     "dress"
+    ],
+    "facial": "none",
+    "height": 0.96,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_02": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#c0392b",
+    "hat": "bowler",
+    "hair": "ponytail",
+    "hair_color": "#c9a26b",
+    "extras": [
+     "apron"
+    ],
+    "facial": "none",
+    "height": 1.0,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_03": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#7a4b2a",
+    "hat": "flat_cap",
+    "hair": "ponytail",
+    "hair_color": "#1f1a17",
+    "extras": [
+     "vest"
+    ],
+    "facial": "mustache",
+    "height": 1.0,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_04": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#d9534f",
+    "hat": "straw_hat",
+    "hair": "curly",
+    "hair_color": "#3b2a1e",
+    "extras": [
+     "stripes"
+    ],
+    "facial": "beard",
+    "height": 1.0,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_05": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#d9534f",
+    "hat": "none",
+    "hair": "curly",
+    "hair_color": "#3b2a1e",
+    "extras": [
+     "dress"
+    ],
+    "facial": "beard",
+    "height": 1.0,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_06": {
+   "height": 0.92,
+   "spec": {
+    "outfit": "#16a085",
+    "hat": "flat_cap",
+    "hair": "none",
+    "hair_color": "#8a8a8a",
+    "extras": [
+     "vest"
+    ],
+    "facial": "none",
+    "height": 0.92,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_07": {
+   "height": 1.04,
+   "spec": {
+    "outfit": "#f0ad4e",
+    "hat": "straw_hat",
+    "hair": "side_part",
+    "hair_color": "#a8743c",
+    "extras": [
+     "dress"
+    ],
+    "facial": "none",
+    "height": 1.04,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_08": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#c0392b",
+    "hat": "straw_hat",
+    "hair": "long",
+    "hair_color": "#8a8a8a",
+    "extras": [
+     "buttons"
+    ],
+    "facial": "none",
+    "height": 1.0,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_09": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#8e44ad",
+    "hat": "bowler",
+    "hair": "none",
+    "hair_color": "#c9a26b",
+    "extras": [
+     "dress"
+    ],
+    "facial": "mustache",
+    "height": 1.0,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_10": {
+   "height": 0.92,
+   "spec": {
+    "outfit": "#8e44ad",
+    "hat": "flat_cap",
+    "hair": "none",
+    "hair_color": "#1f1a17",
+    "extras": [
+     "stripes"
+    ],
+    "facial": "none",
+    "height": 0.92,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_11": {
+   "height": 0.92,
+   "spec": {
+    "outfit": "#2980b9",
+    "hat": "flat_cap",
+    "hair": "short",
+    "hair_color": "#a8743c",
+    "extras": [
+     "dress"
+    ],
+    "facial": "none",
+    "height": 0.92,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_12": {
+   "height": 0.92,
+   "spec": {
+    "outfit": "#d9534f",
+    "hat": "flat_cap",
+    "hair": "long",
+    "hair_color": "#3b2a1e",
+    "extras": [
+     "dress"
+    ],
+    "facial": "none",
+    "height": 0.92,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_13": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#5bc0de",
+    "hat": "straw_hat",
+    "hair": "curly",
+    "hair_color": "#6b4423",
+    "extras": [
+     "belt"
+    ],
+    "facial": "mustache",
+    "height": 1.0,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_14": {
+   "height": 1.04,
+   "spec": {
+    "outfit": "#16a085",
+    "hat": "bowler",
+    "hair": "ponytail",
+    "hair_color": "#1f1a17",
+    "extras": [
+     "buttons"
+    ],
+    "facial": "none",
+    "height": 1.04,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_15": {
+   "height": 1.04,
+   "spec": {
+    "outfit": "#e67e22",
+    "hat": "flat_cap",
+    "hair": "none",
+    "hair_color": "#1f1a17",
+    "extras": [],
+    "facial": "beard",
+    "height": 1.04,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "crowd_16": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#5cb85c",
+    "hat": "flat_cap",
+    "hair": "ponytail",
+    "hair_color": "#8a8a8a",
+    "extras": [
+     "stripes"
+    ],
+    "facial": "none",
+    "height": 1.0,
+    "trim": "#d9b45a"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "grenadier_01": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#3a4868",
+    "trim": "#e8d9a8",
+    "hat": "shako",
+    "hat_color": "#151518",
+    "plume": "#151518",
+    "extras": [
+     "cross_straps",
+     "belt",
+     "buttons"
+    ],
+    "strap_color": "#f2efe6",
+    "hair": "short",
+    "hair_color": "#a8743c",
+    "facial": "mustache"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.11,
+    "pivot": [
+     0.51,
+     0.78
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "grenadier_02": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#3a4868",
+    "trim": "#e8d9a8",
+    "hat": "shako",
+    "hat_color": "#151518",
+    "plume": "#151518",
+    "extras": [
+     "cross_straps",
+     "belt",
+     "buttons"
+    ],
+    "strap_color": "#f2efe6",
+    "hair": "short",
+    "hair_color": "#3b2a1e",
+    "facial": "stubble"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.11,
+    "pivot": [
+     0.51,
+     0.78
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "grenadier_03": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#3a4868",
+    "trim": "#e8d9a8",
+    "hat": "shako",
+    "hat_color": "#151518",
+    "plume": "#151518",
+    "extras": [
+     "cross_straps",
+     "belt",
+     "buttons"
+    ],
+    "strap_color": "#f2efe6",
+    "hair": "short",
+    "hair_color": "#6b4423",
+    "facial": "none"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.11,
+    "pivot": [
+     0.51,
+     0.78
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "grenadier_04": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#3a4868",
+    "trim": "#e8d9a8",
+    "hat": "shako",
+    "hat_color": "#151518",
+    "plume": "#151518",
+    "extras": [
+     "cross_straps",
+     "belt",
+     "buttons"
+    ],
+    "strap_color": "#f2efe6",
+    "hair": "short",
+    "hair_color": "#6b4423",
+    "facial": "none"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.11,
+    "pivot": [
+     0.51,
+     0.78
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "grenadier_05": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#3a4868",
+    "trim": "#e8d9a8",
+    "hat": "shako",
+    "hat_color": "#151518",
+    "plume": "#151518",
+    "extras": [
+     "cross_straps",
+     "belt",
+     "buttons"
+    ],
+    "strap_color": "#f2efe6",
+    "hair": "short",
+    "hair_color": "#a8743c",
+    "facial": "stubble"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.11,
+    "pivot": [
+     0.51,
+     0.78
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "grenadier_06": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#3a4868",
+    "trim": "#e8d9a8",
+    "hat": "shako",
+    "hat_color": "#151518",
+    "plume": "#151518",
+    "extras": [
+     "cross_straps",
+     "belt",
+     "buttons"
+    ],
+    "strap_color": "#f2efe6",
+    "hair": "short",
+    "hair_color": "#6b4423",
+    "facial": "stubble"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.11,
+    "pivot": [
+     0.51,
+     0.78
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "grenadier_07": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#3a4868",
+    "trim": "#e8d9a8",
+    "hat": "shako",
+    "hat_color": "#151518",
+    "plume": "#151518",
+    "extras": [
+     "cross_straps",
+     "belt",
+     "buttons"
+    ],
+    "strap_color": "#f2efe6",
+    "hair": "short",
+    "hair_color": "#3b2a1e",
+    "facial": "none"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.11,
+    "pivot": [
+     0.51,
+     0.78
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "grenadier_08": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#3a4868",
+    "trim": "#e8d9a8",
+    "hat": "shako",
+    "hat_color": "#151518",
+    "plume": "#151518",
+    "extras": [
+     "cross_straps",
+     "belt",
+     "buttons"
+    ],
+    "strap_color": "#f2efe6",
+    "hair": "short",
+    "hair_color": "#3b2a1e",
+    "facial": "none"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.11,
+    "pivot": [
+     0.51,
+     0.78
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "grenadier_09": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#3a4868",
+    "trim": "#e8d9a8",
+    "hat": "shako",
+    "hat_color": "#151518",
+    "plume": "#151518",
+    "extras": [
+     "cross_straps",
+     "belt",
+     "buttons"
+    ],
+    "strap_color": "#f2efe6",
+    "hair": "short",
+    "hair_color": "#1f1a17",
+    "facial": "mustache"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.11,
+    "pivot": [
+     0.51,
+     0.78
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "grenadier_10": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#3a4868",
+    "trim": "#e8d9a8",
+    "hat": "shako",
+    "hat_color": "#151518",
+    "plume": "#151518",
+    "extras": [
+     "cross_straps",
+     "belt",
+     "buttons"
+    ],
+    "strap_color": "#f2efe6",
+    "hair": "short",
+    "hair_color": "#6b4423",
+    "facial": "stubble"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 1.11,
+    "pivot": [
+     0.51,
+     0.78
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "police_01": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#1d2a44",
+    "trim": "#d4a23c",
+    "hat": "helmet",
+    "hat_color": "#1d2a44",
+    "extras": [
+     "buttons",
+     "belt",
+     "badge"
+    ],
+    "hair": "short",
+    "facial": "mustache",
+    "hair_color": "#3b2a1e"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  },
+  "police_02": {
+   "height": 1.0,
+   "spec": {
+    "outfit": "#1d2a44",
+    "trim": "#d4a23c",
+    "hat": "helmet",
+    "hat_color": "#1d2a44",
+    "extras": [
+     "buttons",
+     "belt",
+     "badge"
+    ],
+    "hair": "short",
+    "facial": "mustache",
+    "hair_color": "#3b2a1e"
+   },
+   "head": {
+    "w": 1.02,
+    "h": 0.81,
+    "pivot": [
+     0.51,
+     0.48
+    ]
+   },
+   "body": {
+    "w": 0.56,
+    "h": 0.6799999999999999,
+    "pivot": [
+     0.28,
+     0.64
+    ]
+   },
+   "arm": {
+    "w": 0.2,
+    "h": 0.6,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_r": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   },
+   "leg_l": {
+    "w": 0.2,
+    "h": 0.7200000000000001,
+    "pivot": [
+     0.1,
+     0.08
+    ]
+   }
+  }
+ },
+ "gags": {
+  "steam": {
+   "w": 0.5,
+   "h": 0.4
+  },
+  "sweat": {
+   "w": 0.14,
+   "h": 0.22
+  },
+  "question": {
+   "w": 0.3,
+   "h": 0.42
+  },
+  "exclaim": {
+   "w": 0.3,
+   "h": 0.42
+  },
+  "zzz": {
+   "w": 0.4,
+   "h": 0.45
+  },
+  "stars": {
+   "w": 0.6,
+   "h": 0.25
+  },
+  "sparkle": {
+   "w": 0.3,
+   "h": 0.3
+  },
+  "heart": {
+   "w": 0.3,
+   "h": 0.28
+  },
+  "notes": {
+   "w": 0.42,
+   "h": 0.42
+  },
+  "cross": {
+   "w": 0.26,
+   "h": 0.26
+  }
+ }
+}

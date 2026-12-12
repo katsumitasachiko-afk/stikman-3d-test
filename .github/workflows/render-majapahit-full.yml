@@ -1,0 +1,75 @@
+name: render-majapahit-full
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        combo:
+          - {chunk: "0", main_start: "1", main_end: "185", h_start: "0", h_end: "16"}
+          - {chunk: "1", main_start: "186", main_end: "370", h_start: "17", h_end: "33"}
+          - {chunk: "2", main_start: "371", main_end: "555", h_start: "34", h_end: "50"}
+          - {chunk: "3", main_start: "556", main_end: "740", h_start: "51", h_end: "67"}
+          - {chunk: "4", main_start: "741", main_end: "925", h_start: "68", h_end: "84"}
+          - {chunk: "5", main_start: "926", main_end: "1110", h_start: "85", h_end: "101"}
+          - {chunk: "6", main_start: "1111", main_end: "1295", h_start: "102", h_end: "118"}
+          - {chunk: "7", main_start: "1296", main_end: "1480", h_start: "119", h_end: "135"}
+          - {chunk: "8", main_start: "1481", main_end: "1664", h_start: "136", h_end: "151"}
+          - {chunk: "9", main_start: "1665", main_end: "1848", h_start: "152", h_end: "167"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: System deps for Blender headless EEVEE
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libegl1 libegl-mesa0 libgles2 libgl1 libxkbcommon0 libsm6 libxi6 libxrender1 libxfixes3 libxxf86vm1 libxext6
+          free -m; nproc
+      - name: Download Blender 5.2.5 (official, mirror fallback)
+        run: |
+          F=blender-5.2.5-linux-x64.tar.xz
+          for base in \
+            "https://download.blender.org/release/Blender5.2" \
+            "https://ftp.nluug.nl/pub/graphics/blender/release/Blender5.2" \
+            "https://mirror.clarkson.edu/blender/release/Blender5.2"; do
+            if curl -fL --retry 3 -o "$F" "$base/$F"; then break; fi
+          done
+          tar -xf "$F"
+          ./blender-5.2.5-linux-x64/blender --version
+      - name: Fetch CC0 assets + font
+        run: |
+          python3 kit/assets.py fetch
+          python3 kit/assets.py kenney
+          mkdir -p ~/.cache/stickman-studio/fonts
+          curl -fL -o ~/.cache/stickman-studio/fonts/Nunito.ttf "https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
+      - name: Render main chunk (setting E)
+        env:
+          STUDIO_FONT: /home/runner/.cache/stickman-studio/fonts/Nunito.ttf
+          FR_MODE: main
+          FR_START: ${{ matrix.combo.main_start }}
+          FR_END: ${{ matrix.combo.main_end }}
+        run: |
+          set -o pipefail
+          ./blender-5.2.5-linux-x64/blender -b --factory-startup --python full_render.py -- story-majapahit 2>&1 | tee render-main-${{ matrix.combo.chunk }}.log
+          ls story-majapahit/frames | wc -l
+      - name: Render handles chunk (setting E)
+        env:
+          STUDIO_FONT: /home/runner/.cache/stickman-studio/fonts/Nunito.ttf
+          FR_MODE: handles
+          FR_START: ${{ matrix.combo.h_start }}
+          FR_END: ${{ matrix.combo.h_end }}
+        run: |
+          set -o pipefail
+          ./blender-5.2.5-linux-x64/blender -b --factory-startup --python full_render.py -- story-majapahit 2>&1 | tee render-handles-${{ matrix.combo.chunk }}.log
+          ls story-majapahit/frames_h | wc -l
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chunk-${{ matrix.combo.chunk }}
+          path: |
+            story-majapahit/frames/*.jpg
+            story-majapahit/frames_h/*.jpg
+            render-main-${{ matrix.combo.chunk }}.log
+            render-handles-${{ matrix.combo.chunk }}.log
+          if-no-files-found: warn
