@@ -1,0 +1,69 @@
+name: render-chunk7-sub
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        combo:
+          - {chunk: "7a", main_start: "1317", main_end: "1363", h_start: "129", h_end: "132"}
+          - {chunk: "7b", main_start: "1364", main_end: "1410", h_start: "133", h_end: "137"}
+          - {chunk: "7c", main_start: "1411", main_end: "1457", h_start: "138", h_end: "141"}
+          - {chunk: "7d", main_start: "1458", main_end: "1504", h_start: "142", h_end: "146"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: System deps for Blender headless EEVEE
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libegl1 libegl-mesa0 libgles2 libgl1 libxkbcommon0 libsm6 libxi6 libxrender1 libxfixes3 libxxf86vm1 libxext6
+          free -m; nproc
+      - name: Download Blender 5.2.5 (official, mirror fallback)
+        run: |
+          F=blender-5.2.5-linux-x64.tar.xz
+          for base in \
+            "https://download.blender.org/release/Blender5.2" \
+            "https://ftp.nluug.nl/pub/graphics/blender/release/Blender5.2" \
+            "https://mirror.clarkson.edu/blender/release/Blender5.2"; do
+            if curl -fL --retry 3 -o "$F" "$base/$F"; then break; fi
+          done
+          tar -xf "$F"
+          ./blender-5.2.5-linux-x64/blender --version
+      - name: Fetch CC0 assets + font
+        run: |
+          python3 kit/assets.py fetch
+          python3 kit/assets.py kenney
+          mkdir -p ~/.cache/stickman-studio/fonts
+          curl -fL -o ~/.cache/stickman-studio/fonts/Nunito.ttf "https://github.com/google/fonts/raw/main/ofl/nunito/Nunito%5Bwght%5D.ttf"
+      - name: Render main subchunk (setting E)
+        env:
+          STUDIO_FONT: /home/runner/.cache/stickman-studio/fonts/Nunito.ttf
+          FR_MODE: main
+          FR_START: ${{ matrix.combo.main_start }}
+          FR_END: ${{ matrix.combo.main_end }}
+        run: |
+          set -o pipefail
+          ./blender-5.2.5-linux-x64/blender -b --factory-startup --python full_render.py -- smoke 2>&1 | tee render-main-${{ matrix.combo.chunk }}.log
+          ls smoke/frames | wc -l
+      - name: Render handles subchunk (setting E)
+        env:
+          STUDIO_FONT: /home/runner/.cache/stickman-studio/fonts/Nunito.ttf
+          FR_MODE: handles
+          FR_START: ${{ matrix.combo.h_start }}
+          FR_END: ${{ matrix.combo.h_end }}
+        run: |
+          set -o pipefail
+          ./blender-5.2.5-linux-x64/blender -b --factory-startup --python full_render.py -- smoke 2>&1 | tee render-handles-${{ matrix.combo.chunk }}.log
+          ls smoke/frames_h | wc -l
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chunk-${{ matrix.combo.chunk }}
+          path: |
+            smoke/frames/*.jpg
+            smoke/frames_h/*.jpg
+            render-main-${{ matrix.combo.chunk }}.log
+            render-handles-${{ matrix.combo.chunk }}.log
+          if-no-files-found: warn
