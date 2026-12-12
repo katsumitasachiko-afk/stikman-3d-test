@@ -1897,3 +1897,246 @@ if V3B:             # round v3b: the art dressing for the two proof stills lives
     V3B_STAGE = os.environ.get("STUDIO_V3B_DRESS", "all")      # "pre" = only what must run before the bake (the tuner adds the cards later)
     _p3b = os.path.join(os.path.dirname(os.path.abspath(__file__)), "scene_v3b.py")
     exec(compile(open(_p3b, encoding="utf-8").read(), _p3b, "exec"))
+
+# ====================================================================== Majapahit v2: remove Europe, build Trowulan
+# User verdict on v1: European buildings still visible. This pass HIDES every European
+# building/vehicle/clock/interior object (not dressing over them) and builds Majapahit
+# backdrops (candi bentar, tiered candi, joglo/limasan houses, market stalls, palms,
+# umbul-umbul, red-brick fences, dirt roads) on every set, interiors included.
+import re as _re2
+_MJ2_WOVEN = M("#c8a165", "planks", scale=0.55)
+_MJ2_WOVEN2 = M("#b28a52", "planks", scale=0.55)
+_MJ2_IJUK = M("#4a3421", "planks", scale=0.4)
+_MJ2_TILE = M("#8a4630", "brick", scale=0.8)
+_MJ2_WOOD = M("#5d4037", "wood")
+_MJ2_DARK = M("#2a1a10")
+_MJ2_DIRT = M("#a9825e", "dirt")
+_MJ2_FLOOR = M("#7a5230", "planks", scale=0.5)
+
+def _base2(nm):
+    return _re2.sub(r"\.\d+$", "", nm)
+
+_HIDE_EXACT = {
+    # town hall / tower / clock
+    "th_main", "th_plinth", "th_band", "th_cornice", "th_roof", "tower", "tower_plinth",
+    "tower_band", "tower_cornice", "tower_roof", "turret", "turret_roof", "finial", "finial_ball",
+    "gable", "arch", "step", "clock_rim", "clock_face", "clock_pin", "tick", "hour", "minute",
+    "hour_hand", "minute_hand", "clock_case", "clock_hand", "clock_hand_g", "pendulum",
+    "pendulum_rod", "pendulum_bob", "dial",
+    # houses / streets / skyline
+    "house", "walls", "roof", "pilaster", "cornice", "eave_trim", "gable_wall", "gable_win",
+    "gable_win_frame", "plinth", "chimney", "dormer", "dormer_roof", "house_trim", "band",
+    "skyline", "skyline_block", "skyline_roof", "skyline_spire", "skyline_tower",
+    "skyline_hill_town", "church_tower", "church_cornice", "church_spire", "windmill",
+    "windmill_cap", "barracks", "barracks_roof", "barracks_tower", "barracks_tower_roof",
+    "prison_block", "prison_wall", "prison_plaque", "prison_word", "prison_yard",
+    "gate_arch", "gate_bar", "gate_floor", "gate_leaf", "gate_pillar", "gate_rail", "gate_tower",
+    "cell_window", "merlon", "yard_wall", "coping", "masonry", "masonry_back", "masonry_wall",
+    "ad_column", "ad_dome", "ad_rim", "poster", "poster_word", "bollard", "bollard_cap",
+    "fountain", "fountain_water", "fountain_column", "fountain_bowl", "fountain_ball",
+    "planter", "flower_box", "sentry_box", "sentry_roof", "rack_rifle",
+    "th_pennant", "th_bunting", "th_bunting_all", "bs_bunting", "pennant", "flag", "flag_pole",
+    "flag_tip", "banner", "banner_pole", "banner_word", "bunting", "bunting_pole",
+    # train + station
+    "boiler", "cab", "cab_roof", "cab_window", "chassis", "cowcatcher", "smokebox", "stack",
+    "headlamp", "dome", "wagon_end", "wagon_side", "wagon_floor", "wheel", "rail", "rails",
+    "sleeper", "ballast", "platform", "platform_edge", "tele_pole", "tele_bar", "wire",
+    # interiors: walls, wallpaper, portraits, clocks, bookcases, fireplace, chandeliers
+    "wallpaper", "panel", "panelling", "wainscot_back", "wainscot_rail", "moulding_base",
+    "moulding_chair", "moulding_cornice", "moulding_crown", "ceiling", "plaster", "beams",
+    "office_back", "office_floor", "office_roof", "office_roofslab", "office_side", "office_wall",
+    "office_sign", "office_word", "carpet", "carpet_border", "carpet_line", "carpet_trim",
+    "drapes", "drapes_in_art", "drape_panel", "drape_gold", "pelmet", "tapestry", "tapestry_frame",
+    "chandelier", "candle", "candle_stand", "sconce", "sconce_light", "globe", "globe_ball",
+    "safe_back", "safe_bottom", "safe_door", "safe_door_g", "safe_inside", "safe_shelf",
+    "safe_side", "safe_top", "safe_word", "register", "dress_form", "form_stand", "hat_box",
+    "hat_box_lid", "folded_shirt", "boot", "coat", "collar", "button", "hanger", "rack_post",
+    "rack_rail", "captain_coat_rack", "shop_sign", "backdrop", "painted_hill", "stage_curtain",
+    "umbrella", "umbrella_stand", "trashcan", "cardboardBoxOpen", "sideTableDrawers",
+    "drawerLeft", "drawerRight", "coatRackStanding", "pottedPlant", "plantSmall2", "plant", "pot",
+    "pot_plant", "lamp_shade", "lamp_stem", "bulb", "light_shaft", "stile", "sill", "shutter",
+    "louvre", "louvre_frame", "trunk", "leaf", "leaf_band",
+    # rifles / European props
+    "stock", "barrel", "muzzle", "bayonet", "blade", "blades", "sign", "sign_board", "sign_post", "sign_text",
+}
+_HIDE_PREFIX = (
+    "art_window", "art_door", "art_lamp_post", "art_portrait", "art_chandelier",
+    "art_grandfather_clock", "art_bookcase", "art_fireplace", "art_sconce", "art_column",
+    "art_tower_clock", "art_locomotive", "art_far_town", "art_far_fair", "art_pine_tree",
+    "art_town_tree", "art_barred_window", "art_poster_pillar", "art_sentry_box",
+    "art_clothes", "art_coat", "art_boots", "art_cap_flat", "art_wall_lantern",
+    "art_banner", "art_ivy", "art_window_box", "art_window_drapes", "art_photo_backdrop",
+    "art_shop_sign", "art_stone_shield", "shop_sign", "awning", "sign_",
+)
+_KEEP_PREFIX = ("mj_", "nb_", "art_tuft", "art_weed", "art_puff", "art_bird", "art_pigeon",
+                "art_bush", "art_barrel", "art_crate", "art_sack", "art_target", "art_statue",
+                "art_throne", "art_market", "art_dog", "art_cat", "art_hen", "art_goose",
+                "art_hay", "art_well", "art_wheelbarrow", "art_drum", "art_cashbox",
+                "art_newspaper", "art_bucket", "art_flower_pot", "art_far_trees", "art_rail_fence",
+                "art_sandbags", "art_hand_cart")
+_hidden2 = 0
+for _ob in list(bpy.context.scene.objects):
+    _b = _base2(_ob.name)
+    if _b.startswith(_KEEP_PREFIX) or _ob.type in ("LIGHT", "CAMERA"):
+        continue
+    if _b in _HIDE_EXACT or _b.startswith(_HIDE_PREFIX) or "carry_musket" in _b:
+        _ob.animation_data_clear()
+        _ob.hide_render = True
+        _ob.hide_viewport = True
+        _hidden2 += 1
+print(f"MAJAPAHIT V2: hid {_hidden2} European objects")
+
+# dirt roads / wooden floors instead of cobbles and parquet-marble
+for _ob in list(bpy.context.scene.objects):
+    if _ob.type != "MESH" or _ob.hide_render:
+        continue
+    _b = _base2(_ob.name)
+    if _b in ("plaza", "road_south", "road", "street", "sidewalk", "yard", "fair_ground", "firing_line"):
+        if _ob.data.materials: _ob.data.materials[0] = _MJ2_DIRT
+    elif _b == "tile_floor":
+        if _ob.data.materials: _ob.data.materials[0] = _MJ2_FLOOR
+
+def _limasan(at, w=6.0, d=4.6, h=2.9, roof=None, wall=None):
+    """Javanese limasan house facing -y: brick plinth, woven walls, porch pillars, ijuk/tile roof"""
+    box((w + 0.5, d + 0.5, 0.45), at + V(0, 0, 0), _MJ_BRICK2, bevel=0.03, name="mj2_plinth")
+    box((w, d, h), at + V(0, 0, 0.4), wall or _MJ2_WOVEN, bevel=0.03, name="mj2_house")
+    box((1.0, 0.12, 2.0), at + V(0, -d / 2 - 0.04, 0.4), _MJ2_DARK, bevel=0.02, name="mj2_door")
+    for sx in (-1, 1):
+        box((0.85, 0.1, 0.95), at + V(sx * w * 0.3, -d / 2 - 0.04, 1.45), _MJ2_DARK, bevel=0.02, name="mj2_window")
+        box((0.95, 0.06, 0.1), at + V(sx * w * 0.3, -d / 2 - 0.06, 2.42), _MJ2_WOOD, bevel=0.01, name="mj2_win_top")
+        cyl(0.11, h + 0.5, at + V(sx * (w / 2 - 0.35), -d / 2 - 0.85, 0), _MJ2_WOOD, seg=10, name="mj2_pillar")
+    prism([(-d / 2 - 1.15, h + 0.35), (d / 2 + 0.75, h + 0.35), (0.1, h + 2.15)], w + 1.5, at, roof or _MJ2_IJUK, axis="X", name="mj2_roof")
+    box((w * 0.42, 0.34, 0.22), at + V(0, 0.1, h + 2.05), _MJ_BRICK, bevel=0.03, name="mj2_ridge")
+
+def _stall2(at, w=2.6, col=None):
+    """market stall: bamboo posts, sloped thatch awning, goods crates"""
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            cyl(0.06, 2.3, at + V(sx * w / 2, sy * 0.8, 0), _MJ2_WOOD, seg=8, name="mj2_stall_post")
+    box((w + 0.7, 2.1, 0.12), at + V(0, 0, 2.3), col or _MJ2_IJUK, bevel=0.02, rot=(14, 0, 0), name="mj2_stall_roof")
+    box((w, 1.5, 0.75), at + V(0, 0, 0), _MJ2_WOOD, bevel=0.02, name="mj2_stall_counter")
+    for i, c_ in enumerate(("#c0392b", "#e8a33a", "#6a9a3a", "#e8d44a")):
+        ball(0.21, at + V(-w / 2 + 0.45 + i * (w - 0.9) / 3, -0.25, 0.82), M(c_), squash=(1, 1, 0.75), seg=12, name="mj2_goods")
+
+def _brick_fence(at, length=30.0, h=1.5, rot=0):
+    g = []
+    g.append(box((length, 0.45, h), at + V(0, 0, 0), _MJ_BRICK, bevel=0.03, name="mj2_fence"))
+    g.append(box((length, 0.6, 0.22), at + V(0, 0, h), _MJ_BRICK2, bevel=0.02, name="mj2_fence_cap"))
+    n = max(2, int(length // 6))
+    for i in range(n + 1):
+        x = -length / 2 + i * length / n
+        g.append(box((0.8, 0.8, h + 0.55), at + V(x, 0, 0), _MJ_BRICK2, bevel=0.03, name="mj2_fence_post"))
+        g.append(cone(0.55, 0.55, at + V(x, 0, h + 0.55), _MJ_BRICK, seg=4, name="mj2_fence_top"))
+    if rot:
+        grp = group(g, "mj2_fence_g", at=at)
+        grp.rotation_euler = (0, 0, math.radians(rot))
+
+def _tropical_tree(at, h=6.0, seed=1):
+    cyl(0.16, h * 0.55, at, _MJ_TRUNK, seg=10, name="mj2_tree_trunk")
+    for i, (dx, dy, dz, r) in enumerate([(0, 0, h, 1.9), (-1.2, 0.3, h * 0.82, 1.35), (1.2, -0.2, h * 0.86, 1.45), (0.2, 0.9, h * 0.92, 1.2)]):
+        ball(r, at + V(dx, dy, dz), _MJ_LEAF if i % 2 else _MJ_LEAF2, squash=(1, 1, 0.78), seg=14, name="mj2_canopy")
+
+def _backdrop(O, y=11.0, span=34.0, seed=1, hero=False):
+    """a Trowulan street wall behind the action: limasan houses, candi, stalls, palms, fence"""
+    xs = [-span / 2 + i * 7.0 for i in range(int(span // 7) + 1)]
+    for i, x in enumerate(xs):
+        if hero and abs(x + 4) < 5:
+            continue
+        if i % 4 == 2:
+            _candi_tower(O + V(x, y + 2.5, 0), h=10 + (i % 3) * 2, w=3.6)
+        elif i % 4 == 0:
+            _joglo(O + V(x, y + 1.0, 0), w=6.4, d=5.2, h=3.2)
+        else:
+            _limasan(O + V(x, y + (i % 2), 0), w=6.0, roof=_MJ2_TILE if i % 3 == 0 else _MJ2_IJUK,
+                     wall=_MJ2_WOVEN if i % 2 else _MJ2_WOVEN2)
+    _brick_fence(O + V(0, y - 3.4, 0), length=span + 8, h=1.35)
+    for i, x in enumerate((-span / 2 + 3, -7, 6, span / 2 - 3)):
+        _palm(O + V(x, y - 5.5, 0), h=6.5 + (i % 3), lean=0.6 if i % 2 else -0.5, seed=seed * 100 + i)
+        _umbul(O + V(x + 2.2, y - 4.6, 0))
+    _stall2(O + V(-span / 2 + 6, y - 6.5, 0))
+    _stall2(O + V(span / 2 - 6, y - 6.5, 0), col=_MJ_RED)
+
+def _side_rows(O, seed=1):
+    for sx in (-1, 1):
+        for i, y in enumerate((-16, -6, 4)):
+            _limasan(O + V(sx * 21, y, 0), w=5.6, roof=_MJ2_IJUK if i % 2 else _MJ2_TILE)
+        _palm(O + V(sx * 16, -11, 0), h=7, lean=-sx * 0.6, seed=seed * 77 + (sx > 0))
+        _tropical_tree(O + V(sx * 17, -1, 0), h=6.5, seed=seed + sx)
+
+# ---- TH hero: palace of Majapahit where the town hall stood
+_candi_tower(TH + V(-4, 2.8, 0), h=24, w=6.2)                 # fills the old clock-tower frame, no clock
+_joglo(TH + V(9.5, 4.5, 0), w=11, d=7.5, h=4.2)               # pendopo agung
+_limasan(TH + V(-14.5, 4.0, 0), w=7.5, d=5.4, h=3.4, roof=_MJ2_TILE)
+_candi_bentar(TH + V(2.5, 1.2, 0), h=9.5, gap=3.6, w=2.8)
+_backdrop(TH, y=17.0, span=52.0, seed=11, hero=True)
+_side_rows(TH, seed=11)
+_brick_fence(TH + V(0, -34, 0), length=46, h=1.5)
+for i, x in enumerate((-18, -9, 12, 20)):
+    _limasan(TH + V(x, -39, 0), w=6.2, roof=_MJ2_IJUK if i % 2 else _MJ2_TILE)
+    _palm(TH + V(x + 4, -36, 0), h=7, lean=0.5, seed=910 + i)
+
+# ---- outdoor sets: KB barracks street, RG range, TN expedition road, BS street, FR fair
+for _O, _sd in ((KB, 21), (RG, 31), (TN, 41), (BS, 51), (FR, 61)):
+    _backdrop(_O, y=12.0, span=42.0, seed=_sd)
+    _side_rows(_O, seed=_sd)
+    _brick_fence(_O + V(0, -24, 0), length=40, h=1.4)
+    for i, x in enumerate((-14, 0, 14)):
+        _limasan(_O + V(x, -29, 0), w=6.0, roof=_MJ2_TILE if i == 1 else _MJ2_IJUK)
+    box((5.0, 44, 0.08), _O + V(0, -8, 0), _MJ2_DIRT, bevel=0, name="mj2_dirt_road")
+# TN: dirt expedition road where the rails were
+box((70, 4.6, 0.08), TN + V(0, 0, 0.01), _MJ2_DIRT, bevel=0, name="mj2_expedition_road")
+
+# ---- interiors as joglo/pendopo rooms: woven back + side walls, pillars, tiered roof
+def _joglo_room(O, w=9.0, back_y=2.8, h=3.6, side_x=4.3):
+    box((w + 1.2, 0.22, h), O + V(0, back_y, 0), _MJ2_WOVEN, bevel=0.02, name="mj2_room_back")
+    box((w + 1.2, 0.3, 0.85), O + V(0, back_y - 0.05, 0), _MJ_BRICK2, bevel=0.02, name="mj2_room_brick")
+    for sx in (-1, 1):
+        box((0.22, 7.6, h), O + V(sx * side_x, back_y - 3.6, 0), _MJ2_WOVEN2, bevel=0.02, name="mj2_room_side")
+        for yy in (back_y - 0.5, back_y - 3.4, back_y - 6.2):
+            cyl(0.13, h + 0.4, O + V(sx * (side_x - 0.45), yy, 0), _MJ2_WOOD, seg=10, name="mj2_room_pillar")
+    for x in (-w / 3, 0, w / 3):
+        cyl(0.13, h + 0.4, O + V(x, back_y - 0.45, 0), _MJ2_WOOD, seg=10, name="mj2_room_pillar")
+    prism([(-4.6, h + 0.25), (4.6, h + 0.25), (0, h + 2.1)], w + 1.6, O + V(0, back_y - 3.4, 0), _MJ2_IJUK, axis="X", name="mj2_room_roof")
+    prism([(-2.2, h + 1.75), (2.2, h + 1.75), (0, h + 2.9)], w * 0.5, O + V(0, back_y - 3.4, 0), _MJ2_IJUK, axis="X", name="mj2_room_roof2")
+    # woven wall hanging (no portrait): red/gold cloth panel + umbul-umbul pair
+    box((1.5, 0.06, 1.9), O + V(0.4, back_y - 0.16, 1.25), _MJ_RED, bevel=0.01, name="mj2_hanging")
+    box((1.5, 0.07, 0.28), O + V(0.4, back_y - 0.17, 2.95), _MJ_GOLD, bevel=0.01, name="mj2_hanging_top")
+    _umbul(O + V(-side_x + 0.8, back_y - 0.8, 0), h=3.1)
+    _umbul(O + V(side_x - 0.8, back_y - 0.8, 0), h=3.1, col=_MJ_GOLD)
+
+_joglo_room(OF, w=8.8, back_y=2.85, h=3.7, side_x=4.35)
+_joglo_room(SH, w=8.0, back_y=2.85, h=3.5, side_x=3.95)
+_joglo_room(PL, w=10.0, back_y=3.6, h=5.6, side_x=4.95)
+# SH market goods where the clothes rail was
+_stall2(SH + V(-2.2, 1.55, 0), w=2.4)
+_stall2(SH + V(2.6, 1.7, 0), w=2.2, col=_MJ_RED)
+# OF lontar shelf where the bookcase/clock were
+for _sx in (2.1, 3.5):
+    box((1.15, 0.34, 1.9), OF + V(_sx, 2.35, 0), _MJ2_WOOD, bevel=0.02, name="mj2_shelf")
+    for _r in range(4):
+        for _c in range(3):
+            cyl(0.055, 0.62, OF + V(_sx - 0.32 + _c * 0.32, 2.12, 0.32 + _r * 0.44), _MJ_CREAM, axis="X", seg=10, name="mj2_lontar")
+
+# ---- TN: wooden expedition cart under the riders (train hidden, cart follows its animation)
+for _ob in list(bpy.context.scene.objects):
+    if _base2(_ob.name) in ("art_puff", "art_puff_root"):
+        _lw = _ob.matrix_world.translation
+        if _lw.x > 900 and _lw.y > 900:      # locomotive smoke
+            _ob.animation_data_clear(); _ob.hide_render = True; _ob.hide_viewport = True
+_cart = []
+_cx = -26.5
+_cart.append(box((11.5, 2.6, 0.22), TN + V(_cx, 0, 0.95), _MJ2_WOOD, bevel=0.03, name="mj2_cart_floor"))
+for _sy in (-1, 1):
+    _cart.append(box((11.5, 0.1, 0.6), TN + V(_cx, _sy * 1.25, 1.12), _MJ2_WOVEN2, bevel=0.02, name="mj2_cart_side"))
+    for _wx in (_cx - 4.2, _cx + 4.2):
+        _cart.append(cyl(0.68, 0.16, TN + V(_wx, _sy * 1.38, 0.0), _MJ2_WOOD, axis="Y", seg=18, name="mj2_cart_wheel"))
+        _cart.append(cyl(0.18, 0.2, TN + V(_wx, _sy * 1.38, 0.5), _MJ_BRICK2, axis="Y", seg=12, origin="center", name="mj2_cart_hub"))
+for _px in (_cx - 5.5, _cx + 5.5):
+    for _py in (-1.2, 1.2):
+        _cart.append(cyl(0.07, 2.6, TN + V(_px, _py, 1.05), _MJ2_WOOD, seg=8, name="mj2_cart_post"))
+_cart.append(prism([(-1.85, 3.55), (1.85, 3.55), (0, 4.5)], 12.0, TN + V(_cx, 0, 0), _MJ2_IJUK, axis="X", name="mj2_cart_roof"))
+_cart_g = group(_cart, "mj2_cart", at=TN)
+key_move(_cart_g, ta, tb_, to=TN + V(xf(tb_) + 16, 0, 0), kind="linear")
+key_move(_cart_g, tb_, tc_, to=TN + V(xf(tc_) + 16, 0, 0), kind="out")
+
+print("MAJAPAHIT V2 dressing built")
